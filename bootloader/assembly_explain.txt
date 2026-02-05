@@ -1,0 +1,6 @@
+the $ symbol denotes an immediate value or literal constant. It indicates that the following number should be treated as data itself, rather than a memory address holding data. 
+example: movl $48, %eax
+
+$
+
+$$
